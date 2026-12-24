@@ -1,4 +1,4 @@
-# Summer-koi-pond# Summer koi pond
+# Summer koi pond
 
 A live pixel-dot koi pond in 16:9, built in a single HTML file.
 

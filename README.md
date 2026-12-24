@@ -1,5 +1,7 @@
 # Summer koi pond
 
+![Pond Preview](https://github.com/SK25397938/Summer-koi-pond/blob/main/Pond.png)
+
 A live pixel-dot koi pond in 16:9, built in a single HTML file.
 
 ## Run
